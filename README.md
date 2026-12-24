@@ -1,6 +1,6 @@
 # skills
 
-The agent skills I use, as an open source library.
+The agent skills I use, public so anyone can come and look. I'm not taking contributions.
 
 A skill is a folder with a `SKILL.md` file that tells an AI coding agent how to do one kind of job.
 
